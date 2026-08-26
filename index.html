@@ -17,23 +17,58 @@
 </head>
 <body>
   <h1>Privacy Policy — SplitWing</h1>
-  <p class="updated">Last updated: 15 June 2026</p>
+  <p class="updated">Last updated: 25 August 2026</p>
 
   <p>SplitWing ("the Game," "we," "us") is a single-player and online-multiplayer
   arcade flying game. This policy explains what information the Game handles and
-  why. The short version: <strong>we do not run user accounts, we do not show ads,
-  and we do not use third-party analytics or tracking.</strong></p>
+  why. The short version: <strong>we do not run user accounts and we do not use
+  third-party analytics. The Game does show ads, which are served by Google
+  AdMob, and it offers a single optional purchase that removes them. It also
+  keeps an online profile — a display name and your game records — so that
+  multiplayer ranking and the leaderboard can work.</strong></p>
 
   <h2>Information stored on your device</h2>
-  <p>The Game stores the following locally on your device only. It is not transmitted
-  to us and is never sold or shared with third parties:</p>
+  <p>The Game stores the following locally on your device only. It is never
+  transmitted to us, sold, or shared with third parties:</p>
   <ul>
-    <li><strong>Display name</strong> — the name you optionally choose for multiplayer.</li>
     <li><strong>Game settings</strong> — audio, controls, and display preferences.</li>
     <li><strong>Progress</strong> — local gameplay progression and saved options.</li>
+    <li><strong>Ad-free flag</strong> — the yes/no cache described under
+        <em>In-app purchase</em> below.</li>
   </ul>
   <p>You can erase all of this at any time by clearing the app's storage or
   uninstalling the Game.</p>
+
+  <h2>Your online profile</h2>
+  <p>The Game keeps a profile for you on our server so that ranked multiplayer,
+  personal records and the leaderboard can work. There is no account, no
+  password and no sign-up: the profile is keyed by an <strong>install
+  ID</strong> — a random identifier generated on your device the first time the
+  Game runs. It contains no information about you or your device, it is not the
+  advertising ID, and it is not shared with any third party. Clearing the app's
+  storage or uninstalling the Game discards it, and a fresh install generates a
+  new one.</p>
+  <p>The profile holds:</p>
+  <ul>
+    <li>Your <strong>install ID</strong>.</li>
+    <li>The <strong>display name</strong> you optionally choose. If you never set
+        one, the Game uses a randomly assigned callsign.</li>
+    <li>Your <strong>game records</strong> — best wave reached, and win counts for
+        the various modes.</li>
+    <li>Your <strong>online ranking</strong> (an ELO number), which the server
+        calculates from ranked online-PvP results. Each ranked match is recorded
+        so that a result can be confirmed by both players and counted only once.</li>
+  </ul>
+  <p>The profile is created the first time you play online, and not before: if
+  you only ever play single-player, nothing about you is sent to us and no
+  profile exists. Once you have played online, your records are uploaded
+  whenever they change. Your display name and ranking are
+  <strong>publicly visible</strong> to other players — on
+  the in-game leaderboard and in multiplayer lobbies — so please do not use your
+  real name if you would rather not be identified. Nothing else in the profile
+  is shown to other players.</p>
+  <p>We do not use this profile to build an advertising or marketing profile of
+  you, and we do not sell it or share it with third parties.</p>
 
   <h2>Online multiplayer</h2>
   <p>When you start or join an online match, the Game establishes a direct
@@ -49,18 +84,97 @@
         shared peer-to-peer with the other players in your match so the game can be
         played.</li>
   </ul>
-  <p>The signaling relay forwards this connection-setup data between players. It is
-  used in transit to establish the session and is not used to build a profile of
-  you. We do not maintain a persistent server-side database of player personal
-  information.</p>
+  <p>The signaling relay forwards this connection-setup data between players. It
+  is used in transit to establish the session, is not retained once the match
+  ends, and is not used to build a profile of you. The only information we keep
+  after a match is the online profile described above.</p>
+
+  <h2>Advertising</h2>
+  <p>The Game is free and shows a full-screen ad when you choose to continue after
+  a run ends. Ads are served by <strong>Google AdMob</strong>, a Google service. To
+  select and measure ads, the AdMob SDK reads your device's
+  <strong>advertising ID</strong> (Android Advertising ID, or Apple's IDFA where
+  you have allowed tracking) along with coarse technical information about the
+  device and the ad request. That data is collected by Google under
+  <a href="https://policies.google.com/technologies/partner-sites">Google's own
+  privacy policy</a>; we do not receive it and we do not build a profile of you
+  from it.</p>
+  <p>Where the law requires it (for example in the EEA and the UK) you are shown a
+  consent form before personalised ads are used, and on iOS the system tracking
+  prompt applies. You can reset or limit your advertising ID at any time in your
+  device settings.</p>
+
+  <h2>In-app purchase</h2>
+  <p>The Game offers one optional, one-time purchase — the supporter product —
+  which permanently removes ads. It is the only thing sold in the Game: there is no
+  in-game currency, no loot box and no subscription.</p>
+  <p>The transaction itself is handled entirely by the platform store —
+  <strong>Google Play</strong> on Android and the <strong>App Store</strong> on
+  iOS. We <strong>never see or receive your payment details</strong>: no card
+  number, no billing address, and no store account identifier ever reaches the
+  Game or us. Payment data is collected and processed by the store under its own
+  privacy policy.</p>
+  <p>What the Game keeps is a single local yes/no flag recording that the product
+  is owned. That flag is a cache in front of the store <strong>receipt</strong>,
+  which is what actually proves the purchase; the Game re-checks the receipt with
+  the store on launch and when you tap Restore purchases. The flag
+  <strong>never leaves the device</strong> — it is not uploaded to us, and there is
+  no account of yours on any server of ours to hold it. Restoring on a new device
+  works because the store, not we, remembers the purchase.</p>
 
   <h2>Permissions</h2>
-  <p>The Game requests only the <code>INTERNET</code> permission, which is required
-  for online multiplayer. Single-player works fully offline.</p>
+  <p>None of the permissions below shows you a prompt: Android grants them all at
+  install time, and none of them gives the Game access to your camera,
+  microphone, location, contacts, photos or files. Most are added automatically
+  by the Google advertising and billing libraries the Game includes rather than
+  requested by the Game itself. In full, on Android:</p>
+  <ul>
+    <li><code>android.permission.INTERNET</code> — online multiplayer, the profile
+        sync described above, and fetching ads. Single-player works fully
+        offline.</li>
+    <li><code>android.permission.ACCESS_NETWORK_STATE</code> — lets the ad library
+        see whether a network is available before requesting an ad.</li>
+    <li><code>android.permission.VIBRATE</code> — controller and touch haptics.</li>
+    <li><code>com.android.vending.BILLING</code> — required by Google Play to offer
+        the optional ad-removal purchase.</li>
+    <li><code>com.google.android.gms.permission.AD_ID</code> — lets the AdMob
+        library read your device's advertising ID, as described under
+        <em>Advertising</em>.</li>
+    <li><code>android.permission.ACCESS_ADSERVICES_AD_ID</code>,
+        <code>android.permission.ACCESS_ADSERVICES_ATTRIBUTION</code> and
+        <code>android.permission.ACCESS_ADSERVICES_TOPICS</code> — the Android
+        Privacy Sandbox equivalents of the above, used by the AdMob library to
+        select and measure ads on newer versions of Android.</li>
+    <li><code>android.permission.WAKE_LOCK</code> and
+        <code>android.permission.FOREGROUND_SERVICE</code> — added by a background
+        scheduling library that the Google advertising libraries depend on. The
+        Game runs no background services of its own and does nothing while you
+        are not playing.</li>
+    <li><code>com.derrickheiberg.splitwing.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>
+        — a self-addressed permission added by an Android system library. It
+        grants nothing outside the Game; it exists so that the Game's internal
+        messages cannot be received by other apps.</li>
+  </ul>
 
   <h2>Children</h2>
   <p>The Game is suitable for general audiences and does not knowingly collect
-  personal information from children. It contains no accounts, ads, or trackers.</p>
+  personal information from children. It has no user accounts, and we run no
+  analytics or trackers of our own. It does contain third-party advertising and
+  one optional in-app purchase, both described above; the store's own parental
+  controls govern whether a purchase can be made on a given device.</p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>Your online profile is kept for as long as the Game is in service, so that
+  your records and ranking are still there when you come back. There is no
+  account to close, and nothing about you is retained beyond the fields listed
+  under <em>Your online profile</em>.</p>
+  <p>You can have the profile deleted at any time. Write to the contact address
+  at the end of this policy from any address, quoting the install ID shown in
+  <em>Settings &#9656; Statistics</em>, and we will delete the profile row and
+  any stored match records that refer to it. We will confirm once it is done.
+  Deleting the Game from your device without asking us leaves the profile
+  orphaned but unreachable — no future install can reach it, because the install
+  ID that addressed it is gone.</p>
 
   <h2>Data security</h2>
   <p>Multiplayer signaling is performed over encrypted connections (WSS/HTTPS), and
